@@ -20,6 +20,14 @@
 <chummer>
 	<qualities>
 		<quality>
+		  <id>098d5421-36ce-4f29-8410-17096522d7b5</id>
+		  <name>Gossipmonger</name>
+		  <karma>5</karma>
+		  <category>Positive</category>
+		  <source>SR5</source>
+		  <page>1</page>
+		</quality>
+		<quality>
 		  <id>9cfe3a8e-43be-4c3c-bf04-72701b2bff7f</id>
 		  <name>Toxin Accelerator</name>
 		  <karma>5</karma>
