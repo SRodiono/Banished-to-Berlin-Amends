@@ -27,7 +27,7 @@
       <category>Headware</category>
       <ess>Rating * 0.75</ess>
       <capacity>0</capacity>
-      <avail>8</avail>
+      <avail>FixedValues(8, 10)</avail>
       <cost>FixedValues(30000,75000)</cost>
       <minrating>1</minrating>
       <rating>2</rating>
